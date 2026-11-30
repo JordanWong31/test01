@@ -6,14 +6,19 @@
       "result": "fined",
       "since": "2026-11-19T06:25:25+00:00",
       "lastNotified": "2026-11-19T07:03:54+00:00",
-      "errors": 2,
+      "errors": 0,
       "history": [
+        {
+          "at": "2026-11-30T10:04:36+00:00",
+          "result": "fined",
+          "text": "有違例紀錄"
+        },
         {
           "at": "2026-11-30T09:50:54+00:00",
           "result": "error",
           "text": "URLError: <urlopen error timed out>",
-          "last": "2026-11-30T09:55:28+00:00",
-          "count": 2
+          "last": "2026-11-30T10:00:05+00:00",
+          "count": 3
         },
         {
           "at": "2026-11-27T04:03:50+00:00",
@@ -121,14 +126,14 @@
           "text": "有違例紀錄"
         }
       ],
-      "lastChecked": "2026-11-30T09:55:28+00:00",
-      "lastText": "URLError: <urlopen error timed out>",
-      "lastSuccess": "2026-11-30T09:44:16+00:00",
+      "lastChecked": "2026-11-30T10:04:36+00:00",
+      "lastText": "有違例紀錄",
+      "lastSuccess": "2026-11-30T10:04:36+00:00",
       "reminders": 6,
       "stopped": "2026-11-19T07:06:05+00:00"
     }
   },
-  "updated": "2026-11-30T09:55:28+00:00",
+  "updated": "2026-11-30T10:05:37+00:00",
   "checkEveryMinutes": 3.0,
   "remindEveryMinutes": 5.0,
   "running": true,
