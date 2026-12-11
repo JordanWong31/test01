@@ -12,8 +12,8 @@
           "at": "2026-12-09T07:19:28+00:00",
           "result": "fined",
           "text": "有違例紀錄",
-          "last": "2026-12-11T00:16:11+00:00",
-          "count": 316
+          "last": "2026-12-11T00:18:17+00:00",
+          "count": 317
         },
         {
           "at": "2026-12-09T07:18:11+00:00",
@@ -140,17 +140,17 @@
           "text": "有違例紀錄"
         }
       ],
-      "lastChecked": "2026-12-11T00:16:11+00:00",
+      "lastChecked": "2026-12-11T00:18:17+00:00",
       "lastText": "有違例紀錄",
-      "lastSuccess": "2026-12-11T00:16:11+00:00",
+      "lastSuccess": "2026-12-11T00:18:17+00:00",
       "reminders": 6,
       "stopped": "2026-11-19T07:06:05+00:00"
     }
   },
-  "updated": "2026-12-11T00:17:54+00:00",
+  "updated": "2026-12-11T00:18:17+00:00",
   "checkEveryMinutes": 3.0,
   "remindEveryMinutes": 5.0,
-  "running": false,
+  "running": true,
   "controlSince": "QmGdx7xCUj1S",
   "activeHours": "08:00-20:30",
   "quiet": false
