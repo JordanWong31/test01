@@ -6,14 +6,19 @@
       "result": "fined",
       "since": "2026-11-19T06:25:25+00:00",
       "lastNotified": "2026-11-19T07:03:54+00:00",
-      "errors": 0,
+      "errors": 1,
       "history": [
+        {
+          "at": "2026-12-19T11:56:35+00:00",
+          "result": "error",
+          "text": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        },
         {
           "at": "2026-12-19T11:20:02+00:00",
           "result": "fined",
           "text": "有違例紀錄",
-          "last": "2026-12-19T11:46:44+00:00",
-          "count": 9
+          "last": "2026-12-19T11:49:53+00:00",
+          "count": 10
         },
         {
           "at": "2026-12-19T10:49:53+00:00",
@@ -566,14 +571,14 @@
           "text": "有違例紀錄"
         }
       ],
-      "lastChecked": "2026-12-19T11:46:44+00:00",
-      "lastText": "有違例紀錄",
-      "lastSuccess": "2026-12-19T11:46:44+00:00",
+      "lastChecked": "2026-12-19T11:56:35+00:00",
+      "lastText": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+      "lastSuccess": "2026-12-19T11:49:53+00:00",
       "reminders": 6,
       "stopped": "2026-11-19T07:06:05+00:00"
     }
   },
-  "updated": "2026-12-19T11:47:04+00:00",
+  "updated": "2026-12-19T11:57:16+00:00",
   "checkEveryMinutes": 3.0,
   "remindEveryMinutes": 5.0,
   "running": true,
