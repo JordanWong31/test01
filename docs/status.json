@@ -533,7 +533,7 @@
   "updated": "2026-12-19T09:42:16+00:00",
   "checkEveryMinutes": 3.0,
   "remindEveryMinutes": 5.0,
-  "running": true,
+  "running": false,
   "controlSince": "QmGdx7xCUj1S",
   "activeHours": "08:00-20:30",
   "quiet": false
